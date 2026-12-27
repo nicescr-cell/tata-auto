@@ -1,0 +1,18 @@
+{
+  "name": "塔塔冒险队自动化",
+  "main": "main.js",
+  "ignore": [
+    "build",
+    ".git",
+    "captures"
+  ],
+  "packageName": "com.tata.auto.tool",
+  "versionName": "0.1.0",
+  "versionCode": 1,
+  "launchConfig": {
+    "displaySplash": false,
+    "hideLogs": false,
+    "splashText": "塔塔冒险队自动化工具",
+    "stableMode": false
+  }
+}

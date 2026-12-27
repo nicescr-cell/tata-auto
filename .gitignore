@@ -1,0 +1,15 @@
+# 本地采集原图与运行日志
+captures/
+*.log
+
+# 打包与临时文件
+build/
+dist/
+*.apk
+*.tar.gz
+
+# 系统与编辑器缓存
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
